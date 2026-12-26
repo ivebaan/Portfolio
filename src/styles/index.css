@@ -54,3 +54,24 @@ h1{font-size:clamp(42px,6vw,76px);line-height:1;margin-bottom:14px}
 }
 @media(max-width:380px){nav{gap:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Moving tech stack */
+.marquee{overflow:hidden;padding:36px 0;color:#fff}
+.track{display:flex;width:max-content;min-width:200%;animation:slide 50s linear infinite}
+.dragging .track,.gliding .track{animation-play-state:paused}
+@media(hover:hover){.marquee:hover .track{animation-play-state:paused}}
+@media(prefers-reduced-motion:no-preference){
+.marquee{cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.marquee.dragging{cursor:grabbing}
+}
+.track ul{flex:1 0 auto;display:flex;justify-content:space-around;gap:64px;margin:0;padding:0 64px 0 0;list-style:none}
+.badge{flex:none;display:flex;align-items:center;gap:18px;font:600 clamp(22px,2.2vw,28px) Gabarito,system-ui,sans-serif;white-space:nowrap}
+.badge img{flex:none;width:clamp(56px,6vw,76px);height:clamp(56px,6vw,76px);object-fit:contain}
+.badge .white{filter:brightness(0) invert(1)}
+@keyframes slide{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media(prefers-reduced-motion:reduce){
+.marquee{padding:30px 0}
+.track{animation:none;width:auto;min-width:0}
+.track ul{flex:1 1 0;flex-wrap:wrap;justify-content:center;gap:20px 32px;padding:0 16px}
+.track ul[aria-hidden]{display:none}
+}
