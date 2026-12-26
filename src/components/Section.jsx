@@ -1,3 +1,8 @@
-export default function Section({ as: Tag = 'section', id, children }) {
-  return <Tag className="band" id={id}>{children}</Tag>;
+export default function Section({ as: Tag = 'section', id, label, children }) {
+  return (
+    <Tag className="section" id={id}>
+      <p className="label">{label}</p>
+      {children}
+    </Tag>
+  );
 }

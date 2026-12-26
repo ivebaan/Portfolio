@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react';
-import Button from './Button.jsx';
 
 export default function CopyButton({ text, label }) {
   const [message, setMessage] = useState(null);
@@ -19,5 +18,5 @@ export default function CopyButton({ text, label }) {
     }
   }
 
-  return <Button onClick={copy}>{message ?? label}</Button>;
+  return <button className="copy" type="button" onClick={copy}>{message ?? label}</button>;
 }
