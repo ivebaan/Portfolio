@@ -2,6 +2,7 @@ import Hero from './components/Hero.jsx';
 import Projects from './components/Projects.jsx';
 import TechStack from './components/TechStack.jsx';
 import About from './components/About.jsx';
+import Contact from './components/Contact.jsx';
 
 export default function App() {
   return (
@@ -13,6 +14,7 @@ export default function App() {
         <Projects />
         <About />
       </main>
+      <Contact />
     </>
   );
 }
