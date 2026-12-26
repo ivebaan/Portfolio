@@ -1,25 +1,17 @@
-import { featuredProjects, otherProjects } from '../data/projects.js';
-import EventQRLogo from './EventQRLogo.jsx';
+import { projects } from '../data/projects.js';
 import ProjectCard from './ProjectCard.jsx';
 import Section from './Section.jsx';
-import SmallProjectCard from './SmallProjectCard.jsx';
 
 export default function Projects() {
   return (
-    <Section id="work">
-      <h2>Projects</h2>
-      <p className="note">All screens show sample data.</p>
-      <div>
-        {featuredProjects.map((project) => (
-          <ProjectCard key={project.name} project={project}>
-            {project.name === 'EventQR' && <EventQRLogo />}
-          </ProjectCard>
-        ))}
+    <Section id="work" label="Selected work">
+      <div className="heading">
+        <h2>Projects I’ve <em>worked on.</em></h2>
+        <p>Freelance and capstone projects. All screens show sample data.</p>
       </div>
-      <h3 className="more">Also worked on</h3>
-      <div className="small">
-        {otherProjects.map((project) => <SmallProjectCard key={project.name} project={project} />)}
-      </div>
+      {projects.map((project, index) => (
+        <ProjectCard key={project.name} project={project} number={index + 1} />
+      ))}
     </Section>
   );
 }

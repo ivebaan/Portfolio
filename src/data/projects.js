@@ -1,6 +1,6 @@
 // Images go in public/img. Use `screens` for phone screenshots, `web` for a website screenshot,
 // or both.
-export const featuredProjects = [
+export const projects = [
   {
     name: 'FinTrack Mobile',
     kind: 'Freelance project, in progress',
@@ -32,7 +32,7 @@ export const featuredProjects = [
   },
   {
     name: 'EventQR',
-    kind: 'Capstone team project, in progress',
+    kind: 'Capstone team project, completed',
     screens: [
       { src: 'img/eventqr-1.png', alt: 'EventQR landing screen with a sample event pass' },
       { src: 'img/eventqr-2.png', alt: 'EventQR attendee pass with a QR code for a hackathon' },
@@ -46,18 +46,10 @@ export const featuredProjects = [
     ],
     tech: ['Kotlin', 'Java', 'Spring Boot', 'Supabase'],
   },
-];
-
-export const otherProjects = [
   {
     name: 'Wedding invitation site',
+    kind: 'Freelance project',
     about: 'A responsive, interactive invitation built as a freelance frontend project in February 2026.',
     tech: ['React', 'Tailwind CSS'],
-  },
-  {
-    name: 'ClearTrack',
-    about: 'A clearance tracker where students follow their submissions and staff review them. I was a developer on a team of seven.',
-    tech: ['Python', 'Supabase', 'Tailwind CSS'],
-    code: 'https://github.com/ronelatillo/CSIT327-G5-ClearTrack',
   },
 ];

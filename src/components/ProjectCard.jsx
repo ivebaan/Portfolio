@@ -1,32 +1,30 @@
-import { useState } from 'react';
 import BrowserFrame from './BrowserFrame.jsx';
-import CodeLink from './CodeLink.jsx';
 import PhoneFrame from './PhoneFrame.jsx';
-import TechList from './TechList.jsx';
 
-// `children` shows instead of the phones until every screenshot file exists.
-export default function ProjectCard({ project, children }) {
-  const [missing, setMissing] = useState(false);
-  const { name, kind, web, screens = [], about, highlights, tech, code } = project;
+// Shows the project's screens beside its details. Projects without screens get a short text row.
+export default function ProjectCard({ project, number }) {
+  const { name, kind, about, tech, web, screens = [], highlights = [] } = project;
+  const hasPreview = Boolean(web) || screens.length > 0;
   return (
-    <article className="project">
-      <div className="pic">
-        {web && <BrowserFrame {...web} />}
-        {missing ? children : screens.length > 0 && (
-          <div className="phones">
-            {screens.map((screen) => (
-              <PhoneFrame key={screen.src} {...screen} onMissing={() => setMissing(true)} />
-            ))}
-          </div>
-        )}
-      </div>
+    <article className={hasPreview ? 'project' : 'project plain'}>
+      {hasPreview && (
+        <div className="screens">
+          {web && <BrowserFrame {...web} />}
+          {screens.length > 0 && (
+            <div className="phones">
+              {screens.map((screen) => <PhoneFrame key={screen.src} {...screen} />)}
+            </div>
+          )}
+        </div>
+      )}
       <div>
+        <p className="count">{String(number).padStart(2, '0')} / {kind}</p>
         <h3>{name}</h3>
-        <p className="kind">{kind}</p>
         <p>{about}</p>
-        <ul>{highlights.map((item) => <li key={item}>{item}</li>)}</ul>
-        <TechList items={tech} />
-        <CodeLink href={code} project={name} />
+        {highlights.length > 0 && (
+          <ul className="highlights">{highlights.map((item) => <li key={item}>{item}</li>)}</ul>
+        )}
+        <p className="meta">{tech.join(', ')}</p>
       </div>
     </article>
   );

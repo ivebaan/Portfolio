@@ -1,7 +1,7 @@
-export default function PhoneFrame({ src, alt, onMissing }) {
+export default function PhoneFrame({ src, alt }) {
   return (
     <div className="phone">
-      <img src={src} alt={alt} onError={onMissing} />
+      <img src={src} alt={alt} loading="lazy" />
     </div>
   );
 }
