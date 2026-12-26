@@ -75,3 +75,17 @@ h1{font-size:clamp(42px,6vw,76px);line-height:1;margin-bottom:14px}
 .track ul{flex:1 1 0;flex-wrap:wrap;justify-content:center;gap:20px 32px;padding:0 16px}
 .track ul[aria-hidden]{display:none}
 }
+
+/* Phone previews */
+.phones{display:flex;justify-content:center;align-items:center;gap:3.5%;padding:9% 5%}
+.phone{flex:0 1 210px;border:5px solid #10181b;border-radius:24px;overflow:hidden;background:#10181b;box-shadow:0 16px 30px #0005}
+.phone:nth-child(2):nth-last-child(2){transform:scale(1.12)}
+.phone img{width:100%}
+@media(max-width:480px){.phone{border-width:3px;border-radius:14px}}
+
+/* Website preview, with the phones overlapping its lower edge */
+.browser{margin:6%;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 16px 30px #0005}
+.dots{display:flex;gap:6px;padding:9px 12px;background:#e3e9e6}
+.dots i{width:9px;height:9px;border-radius:50%;background:#a9b8b1}
+.browser + .phones{position:relative;margin-top:-19%}
+@media(max-width:480px){.browser{border-radius:8px}.dots{gap:4px;padding:6px 8px}.dots i{width:6px;height:6px}}
