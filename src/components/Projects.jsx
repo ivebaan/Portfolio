@@ -7,7 +7,7 @@ export default function Projects() {
     <Section id="work" label="Selected work">
       <div className="heading">
         <h2>Projects I’ve <em>worked on.</em></h2>
-        <p>Freelance and capstone projects. All screens show sample data.</p>
+        <p>Freelance and capstone projects. FinTrack and EventQR screens show sample data.</p>
       </div>
       {projects.map((project, index) => (
         <ProjectCard key={project.name} project={project} number={index + 1} />

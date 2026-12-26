@@ -49,7 +49,14 @@ export const projects = [
   {
     name: 'Wedding invitation site',
     kind: 'Freelance project',
+    web: { src: 'img/wedding-web.jpg', alt: 'Wedding invitation home page with a floral logo over a photo of the couple' },
     about: 'A responsive, interactive invitation built as a freelance frontend project in February 2026.',
+    highlights: [
+      'Countdown to the wedding day',
+      'Venue details with a map link and QR code',
+      'Photo gallery, dress code and FAQ pages',
+      'RSVP page that opens a short form',
+    ],
     tech: ['React', 'Tailwind CSS'],
   },
 ];
