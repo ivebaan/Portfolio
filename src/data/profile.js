@@ -1,9 +1,11 @@
 export const profile = {
   name: 'Rod Ivanne Aytona',
-  shortName: 'Rod Ivanne',
+  shortName: 'rod ivanne.',
   photo: 'img/me.jpg', // save your photo as public/img/me.jpg
-  role: 'Web and mobile developer',
-  intro: 'I’m an IT student and freelance developer. I build apps from the screens people tap to the backend behind them.',
+  headline: 'I build web and mobile apps, from first screen to',
+  headlineEnd: 'backend.', // shown in burgundy
+  intro: 'I’m Rod Ivanne Aytona, an IT student and freelance developer.',
+  location: 'Cebu, Philippines',
   facts: [
     { label: 'Based in', value: 'Cebu, Philippines' },
     { label: 'Studying at', value: 'CIT University' },
@@ -16,9 +18,25 @@ export const profile = {
 };
 
 export const navLinks = [
-  { label: 'Work', href: '#work' },
   { label: 'About', href: '#about' },
+  { label: 'Experience', href: '#experience' },
+  { label: 'Work', href: '#work' },
   { label: 'Contact', href: '#contact' },
+];
+
+export const experience = [
+  {
+    when: '2026 to now',
+    title: 'Freelance developer',
+    place: 'Cebu, Philippines',
+    about: 'FinTrack for mobile and web, and a wedding invitation site.',
+  },
+  {
+    when: 'Until 2027',
+    title: 'BS Information Technology',
+    place: 'Cebu Institute of Technology – University',
+    about: 'Built EventQR with my capstone team.',
+  },
 ];
 
 export const certifications = [

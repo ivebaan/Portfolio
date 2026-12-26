@@ -1,26 +1,24 @@
 import { profile } from '../data/profile.js';
 import Button from './Button.jsx';
-import Navbar from './Navbar.jsx';
-import ProfilePhoto from './ProfilePhoto.jsx';
 
 export default function Hero() {
   return (
     <header className="hero">
-      <ProfilePhoto src={profile.photo} name={profile.name} />
-      <Navbar />
-      <div className="intro" id="intro">
-        <h1>{profile.name}</h1>
-        <p className="role">{profile.role}</p>
+      <div className="intro">
+        <h1>{profile.headline} <em>{profile.headlineEnd}</em></h1>
         <p>{profile.intro}</p>
-        <div className="go">
+        <div className="actions">
           <Button href="#work">See my work</Button>
-          <Button href={profile.github} variant="secondary">GitHub</Button>
+          <Button href="#contact" variant="secondary">Contact me</Button>
         </div>
-        <ul className="facts">
+        <dl className="facts">
           {profile.facts.map(({ label, value }) => (
-            <li key={label}><span>{label}</span> {value}</li>
+            <div key={label}><dt>{label}</dt><dd>{value}</dd></div>
           ))}
-        </ul>
+        </dl>
+      </div>
+      <div className="portrait">
+        <img src={profile.photo} alt={profile.name} width="960" height="960" />
       </div>
     </header>
   );
