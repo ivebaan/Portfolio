@@ -1,0 +1,28 @@
+export const profile = {
+  name: 'Rod Ivanne Aytona',
+  shortName: 'Rod Ivanne',
+  photo: 'img/me.jpg', // save your photo as public/img/me.jpg
+  role: 'Web and mobile developer',
+  intro: 'I’m an IT student and freelance developer. I build apps from the screens people tap to the backend behind them.',
+  facts: [
+    { label: 'Based in', value: 'Cebu, Philippines' },
+    { label: 'Studying at', value: 'CIT University' },
+    { label: 'Graduating', value: '2027' },
+  ],
+  email: 'rodivanne.aytona@gmail.com',
+  github: 'https://github.com/ivebaan',
+  education: 'I’m finishing a Bachelor of Science in Information Technology at Cebu Institute of Technology – University, and expect to graduate in 2027.',
+  experience: 'Since 2026 I’ve also freelanced, building responsive interfaces and, more recently, a mobile app with its own backend. I use AI-assisted tools to help build, test and debug my projects.',
+};
+
+export const navLinks = [
+  { label: 'Work', href: '#work' },
+  { label: 'About', href: '#about' },
+  { label: 'Contact', href: '#contact' },
+];
+
+export const certifications = [
+  { name: 'AWS Generative AI Foundations', date: '2026-11', label: 'Nov 2026' },
+  { name: 'IBM Artificial Intelligence Fundamentals', date: '2026-04', label: 'Apr 2026' },
+  { name: 'AI Class ASEAN', date: '2025-11', label: 'Nov 2025' },
+];
