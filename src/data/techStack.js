@@ -1,6 +1,6 @@
 // Used by both the moving strip and the "What I work with" list.
 // Logos are in public/img/tech (from devicon.dev; Expo is from simpleicons.org).
-// Add `white: true` to a logo that is too dark to see on the teal background.
+// Add `white: true` to a logo that is too dark to see on the black page.
 export const skills = [
   {
     group: 'Languages',
