@@ -1,22 +1,29 @@
 import { profile } from '../data/profile.js';
-import Button from './Button.jsx';
 import CopyButton from './CopyButton.jsx';
+import Icon from './Icon.jsx';
 import Section from './Section.jsx';
 
 export default function Contact() {
   return (
-    <Section as="footer" id="contact">
-      <div className="contact">
-        <div>
-          <h2>Have a project or a role in mind?</h2>
-          <p>Email me and tell me about it.</p>
-        </div>
-        <div>
-          <p className="mail"><a href={`mailto:${profile.email}`}>{profile.email}</a></p>
-          <div className="go">
+    <Section as="footer" id="contact" label="Contact">
+      <div className="panel">
+        <h2>Have a project or a role in mind? <em>Tell me about it.</em></h2>
+        <div className="reach">
+          <div>
+            <h3 className="minor">Email me</h3>
+            <a className="mail" href={`mailto:${profile.email}`}>{profile.email}</a>
             <CopyButton text={profile.email} label="Copy email" />
-            <Button href={profile.github} variant="secondary">GitHub</Button>
           </div>
+          <ul className="links">
+            <li>
+              <a href={profile.github}>
+                <img src="img/tech/github.svg" alt="" width="22" height="22" />
+                {profile.github.replace('https://', '')}
+                <Icon name="arrow" />
+              </a>
+            </li>
+            <li><span><Icon name="pin" />{profile.location}</span></li>
+          </ul>
         </div>
       </div>
       <div className="end">
