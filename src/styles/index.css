@@ -47,10 +47,27 @@ h1{font-size:clamp(42px,6vw,76px);line-height:1;margin-bottom:14px}
 @keyframes circle{to{transform:rotate(1turn)}}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}}
 
+.project{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:center;margin-top:clamp(40px,6vw,80px)}
+.pic{border-radius:14px;overflow:hidden;background:#15173d99}
+.pic img{width:100%}
+.mark{aspect-ratio:1360/850;background:#2d2a7c;display:flex;align-items:center;justify-content:center;gap:6%;color:#fff;font:700 clamp(34px,5.4vw,72px) Gabarito,system-ui,sans-serif}
+.mark svg{width:20%}
+h3{font-size:clamp(26px,2.6vw,34px)}
+.kind{color:var(--soft);margin:6px 0 14px}
+.project ul{margin:0 0 16px;padding-left:1.1em}
+.project li{margin-bottom:6px}
+.project li::marker{color:var(--link)}
+.tech{color:var(--soft);margin-bottom:10px}
+.project a,.small a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.more{margin-top:clamp(56px,8vw,96px);font-size:26px}
+.small{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,64px);margin-top:20px}
+h4{font-size:22px;margin-bottom:8px}
+
 @media(max-width:760px){
 .hero{height:auto}
 .intro{width:100%;margin:26px 0 0}
 .photo{position:relative;order:1;top:auto;right:auto;width:min(62vw,270px);margin:84px auto 72px;transform:none}
+.project,.row,.contact,.small{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:380px){nav{gap:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -81,6 +98,7 @@ h1{font-size:clamp(42px,6vw,76px);line-height:1;margin-bottom:14px}
 .phone{flex:0 1 210px;border:5px solid #10181b;border-radius:24px;overflow:hidden;background:#10181b;box-shadow:0 16px 30px #0005}
 .phone:nth-child(2):nth-last-child(2){transform:scale(1.12)}
 .phone img{width:100%}
+.note{color:var(--soft);margin:10px 0 0}
 @media(max-width:480px){.phone{border-width:3px;border-radius:14px}}
 
 /* Website preview, with the phones overlapping its lower edge */
