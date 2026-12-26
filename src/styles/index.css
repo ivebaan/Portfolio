@@ -63,6 +63,18 @@ h3{font-size:clamp(26px,2.6vw,34px)}
 .small{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,64px);margin-top:20px}
 h4{font-size:22px;margin-bottom:8px}
 
+.row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:16px clamp(24px,4vw,64px)}
+.row + .row{margin-top:clamp(40px,5vw,64px)}
+.row h3{font-size:24px}
+.row p:last-child{margin-bottom:0}
+.lead{font-size:21px;line-height:1.45}
+.certs{list-style:none;margin:0;padding:0}
+dl{margin:0}
+.certs li,dl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:18px}
+.certs li + li,dl div + div{margin-top:14px}
+.certs time,dt{color:var(--soft)}
+dd{margin:0}
+
 @media(max-width:760px){
 .hero{height:auto}
 .intro{width:100%;margin:26px 0 0}
